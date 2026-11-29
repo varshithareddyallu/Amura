@@ -45,7 +45,7 @@ def abcd(c):
         
         else:
             client = openai.OpenAI(
-        api_key=(""AIML_API_KEY""),
+        api_key=os.getenv("AIML_API_KEY"),
         base_url="https://api.aimlapi.com",
 )
 
